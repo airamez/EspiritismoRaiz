@@ -14,4 +14,4 @@
 
 | Conteúdo | URL do vídeo |
 | --- | --- |
-| [Julgar](julgar.md) | |
+| [Julgar](julgar.md) | [Youtube](https://youtu.be/YZz-H0boQKE) |

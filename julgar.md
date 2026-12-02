@@ -235,7 +235,7 @@ Lucas 11:42
 - Evangelho, cap. X, item 20 - ver o mal não é proibido
 - O Consolador, questão 63 - analisar, não sentenciar
 
-### Oito casos
+### Sete casos
 
 #### 1. O Livro dos Espíritos, 630 e 631 - distinguir o bem do mal
 
