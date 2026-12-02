@@ -6,7 +6,7 @@
 - Julgar é um dos temas que mais me impressiona. A Bíblia, os livros
   espíritas e o bom senso mostram que não se trata apenas de "não julgar"
 - É um dos temas mais fundamentais e, ao mesmo tempo, dos mais mal entendidos
-- Quando o assunto surge e eu abordo dessa forma, muitos veem como polemico
+- Quando o assunto surge e eu abordo dessa forma, muitos veem como polemico 
   e focam só na primeira parte dos textos e deixam de compreender o fundamento,
   uma lição e ferramenta fundamentais para à nossa evolução
 - O mesmo acontece com outros conceitos do espiritismo,
@@ -77,7 +77,6 @@
 ## Referências da Bíblia
 
 - Citações da Nova Versão Internacional (NVI)
-- Os cinco casos abaixo são os que mais afastam a leitura "julgar é errado"
 
 ### Onde o texto fala de julgar
 
@@ -101,7 +100,9 @@
 - Lucas 11:42 - o dízimo das hortaliças no lugar da justiça e do amor
 - João 8:7-11 - "Aquele que dentre vós está sem pecado seja o primeiro que atire a pedra nela. [...] Vai-te e não peques mais."
 
-### Cinco casos
+### Seis casos
+
+- Os seis casos abaixo são os que mais afastam a ideia de que "julgar é errado"
 
 #### 1. João 7:24 - a ordem é julgar
 
@@ -203,7 +204,7 @@ João 5:30
 - Ele qualifica o próprio juízo como justo
 - Justo, aqui, é o juízo que ouviu e não favorece quem julga
 
-### A hipocrisia das regras
+#### 6. Mateus 23:23-24 e Lucas 11:42 - a hipocrisia das regras
 
 - Jesus chama os fariseus de hipócritas
 - O rigor deles está no dízimo da hortelã, do endro e do cominho
