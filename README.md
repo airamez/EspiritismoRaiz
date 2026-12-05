@@ -12,6 +12,8 @@
 - O mesmo acontece com outros conceitos do espiritismo,
   que pretendo abordar de forma crítica e mais profunda
 
+[Canal no Youtube](https://www.youtube.com/@EspiritismoRaiz-n2r)
+
 | Conteúdo | URL do vídeo |
 | --- | --- |
-| [Julgar](julgar.md) | [Youtube](https://youtu.be/YZz-H0boQKE) |
+| [Julgar](julgar.md) | [Youtube](https://youtu.be/nb7M5MvPF1w) |
