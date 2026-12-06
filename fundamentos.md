@@ -19,7 +19,7 @@
 - Partimos do princípio que estamos errados, mas tentaremos errar o menos possível nas interpretações
 - Sempre aplique os seus valores e crítica
 
->> Sugestão: Não terceirize a interpretação ou aceite cegamente as interpretações da "palavra" de Deus, faz parte do nosso processo da nossa evolução
+>> Sugestão: Não terceirize a interpretação ou aceite cegamente as interpretações da "palavra" de Deus, faz parte do nosso processo de evolução
 
 ## Espírito
 
@@ -39,6 +39,8 @@ do mundo corpóreo.
 ```
 O espírito do homem é a lâmpada do SENHOR, e vasculha cada parte do seu ser.
 ```
+
+- Provérbios é um livro de sabedoria do Antigo Testamento
 
 ### Lucas 24:37-39
 
@@ -64,13 +66,15 @@ fariseus se levantaram e começaram a discutir intensamente, dizendo:
 espírito ou anjo falou com ele?"
 ```
 
->> Saduceus e fariseus eram dois grupos entre os judeus
-- Saduceus eram o grupo ligado ao templo
-  - Aceitavam a Lei escrita de Moisés
-  - Negavam a ressurreição, os anjos e os espíritos
-- Fariseus eram mestres dedicados à Lei
-  - Guardavam também as tradições recebidas dos antigos
-  - Admitiam a ressurreição, os anjos e os espíritos
+- Paulo está preso e fala ao tribunal dos judeus, em Jerusalém
+
+-  Saduceus e fariseus eram dois grupos entre os judeus
+   - Saduceus eram o grupo ligado ao templo
+     - Aceitavam a Lei escrita de Moisés
+     - Negavam a ressurreição, os anjos e os espíritos
+   - Fariseus eram mestres dedicados à Lei
+     - Guardavam também as tradições recebidas dos antigos
+     - Admitiam a ressurreição, os anjos e os espíritos
 
 ### 1 João 4:1
 
@@ -80,17 +84,18 @@ para ver se eles procedem de Deus, porque muitos falsos profetas
 têm saído pelo mundo.
 ```
 
+- João escreve às comunidades cristãs
+- Há quem diga trazer uma mensagem da parte de Deus
+
 ### João 3:6
 
 ```
 O que nasce da carne é carne, mas o que nasce do Espírito é espírito.
 ```
 
->> Jesus fala com Nicodemos sobre nascer de novo
+- Jesus fala com Nicodemos sobre nascer de novo
 - Nicodemos (autoridade judaica) pergunta como um velho nasce outra vez
 - Jesus responde: nascer da água e do Espírito
-- O que nasce da carne é carne
-- O que nasce do Espírito é espírito
 
 ### Lucas 1:17
 
@@ -102,6 +107,7 @@ para deixar um povo preparado para o Senhor".
 ```
 
 >> Elias (profeta de Israel, séculos antes de João)
+- O anjo fala a Zacarias (pai de João), antes do nascimento
 
 ## Reencarnação
 
@@ -197,6 +203,8 @@ pais; do contrário, eu virei e castigarei a terra com maldição."
 - O envio é antes do grande dia do SENHOR
 - Elias fará os pais e os filhos voltarem uns aos outros
 - A promessa nomeia Elias, o profeta de séculos antes
+- Malaquias é profeta do Antigo Testamento
+- Deus fala, muito depois de Elias ter vivido
 
 #### **Mateus 11:13-15** - este é o Elias que havia de vir
 
@@ -212,6 +220,7 @@ Aquele que tem ouvidos, ouça!
 - João é outro homem, filho de Zacarias e Isabel
 - Elias é o profeta de séculos antes
 - Jesus identifica João com Elias
+- Jesus fala à multidão a respeito de João Batista
 
 #### **Mateus 17:10-13** - Elias já veio
 
@@ -265,6 +274,8 @@ de onde vem nem para onde vai. Assim acontece com todos
 os nascidos do Espírito".
 ```
 
+- Jesus conversa com Nicodemos, que veio procurá-lo
+
 #### **João 3:16-17** - o mundo salvo, não condenado
 
 ```
@@ -273,6 +284,8 @@ para que todo o que nele crer não pereça, mas tenha a vida eterna.
 Pois Deus enviou o seu Filho ao mundo, não para condenar o mundo,
 mas para que este fosse salvo por meio dele.
 ```
+
+- Jesus continua a mesma conversa com Nicodemos
 
 ### Referência contrárias a Reencarnação
 
@@ -296,6 +309,7 @@ e depois disso enfrentar o juízo,
 ```
 
 >> A reencação é o retorno do espírito, não do homem
+- A carta fala do sacrifício de Cristo
 
 #### **Jó 7:9-10** - quem desce à sepultura não volta
 
@@ -307,6 +321,7 @@ a sua habitação não mais o conhecerá.
 ```
 
 >> A reencação é o retorno do espírito, não do homem
+- Jó fala, doente, sobre o homem que morre
 
 #### **Jó 14:10-12** - o homem se deita e não se levanta
 
@@ -322,6 +337,7 @@ do seu sono.
 - O homem morre e morto permanece
 - O homem se deita e não se levanta
 - Ele não acorda enquanto os céus existirem
+- Jó segue na mesma conversa sobre a morte
 
 #### **Salmos 78:39** - brisa passageira que não retorna
 
@@ -331,6 +347,7 @@ brisa passageira que não retorna.
 ```
 
 - O mortal é brisa que não retorna
+- O salmo recorda Israel no deserto
 
 #### **Eclesiastes 9:5-6** - sem parte debaixo do sol
 
@@ -344,6 +361,7 @@ do que acontece debaixo do sol.
 
 - Nunca mais terão parte no que acontece debaixo do sol
 - O versículo também diz que os mortos nada sabem
+- Eclesiastes é uma reflexão sobre a vida humana
 
 #### **Eclesiastes 12:7** - o espírito volta a Deus
 
@@ -355,6 +373,7 @@ e o espírito volte a Deus, que o deu.
 - O pó volta à terra
 - O espírito volta a Deus, que o deu
 - O destino do espírito, na frase, é Deus
+- O livro descreve o fim da vida do homem
 
 #### **Lucas 23:43** - hoje estará comigo no paraíso
 
@@ -379,6 +398,7 @@ e os que fizeram o mal ressuscitarão para serem condenados."
 
 - Os que estão nos túmulos ouvem e saem
 - O destino é a vida ou a condenação
+- Jesus fala aos líderes judeus, em Jerusalém
 
 #### **Daniel 12:2** - acordar para a vida ou para o desprezo
 
@@ -389,6 +409,7 @@ eterna, outros para a vergonha, para o desprezo eterno.
 
 - Os que dormem no pó acordam
 - Uns para a vida eterna, outros para o desprezo eterno
+- Daniel está numa visão sobre o tempo do fim
 
 #### **2 Coríntios 5:8-10** - deixar o corpo e o tribunal
 
@@ -404,6 +425,7 @@ do corpo, quer sejam boas quer sejam más.
 - Ausente do corpo é habitar com o Senhor
 - O tribunal julga as obras feitas por meio do corpo
 - Entre a morte e o juízo o texto não põe outro corpo
+- Paulo escreve à igreja de Corinto
 
 ## Comunicação com os espíritos
 
@@ -463,6 +485,7 @@ o seu Deus, vai expulsar aquelas nações da presença de vocês.
 - Médium (quem chama os mortos)
 - Abominação (prática que Deus rejeita)
 - A lista existe porque a consulta existia
+- Moisés segue na mesma fala ao povo
 
 #### **Deuteronômio 18:14** - as nações dão ouvidos à magia
 
@@ -474,6 +497,7 @@ não permitiu tais práticas.
 
 - As nações davam ouvidos à magia e à adivinhação
 - Ao povo de Israel o SENHOR não permitiu essas práticas
+- Moisés ainda fala ao povo, antes da entrada na terra
 
 #### **Levítico 19:31** - não recorrer aos médiuns
 
@@ -486,6 +510,8 @@ o Deus de vocês."
 - A ordem é não recorrer aos médiuns
 - Quem os consulta se contamina
 - A frase fecha: "Eu sou o SENHOR"
+- Levítico é o terceiro livro da Lei
+- Deus manda Moisés dizer isto ao povo
 
 ### Onde o texto fala de espíritos e de mortos
 
@@ -568,6 +594,7 @@ vocês jamais verão a luz!
 
 - A consulta pede aos mortos em favor dos vivos
 - A resposta pedida é a lei e os mandamentos
+- Isaías fala ao povo de Judá, num tempo de ameaça
 
 #### **1 Crônicas 10:13-14** - Saul consultou a médium
 
@@ -583,6 +610,7 @@ filho de Jessé.
 - Consultou uma médium em vez do SENHOR
 - 1 Samuel 28 narra essa consulta
 - Nela Samuel fala e confirma a palavra do SENHOR
+- O livro conta o fim do reinado de Saul
 
 #### **Mateus 17:3** - Moisés e Elias conversam com Jesus
 
@@ -608,6 +636,7 @@ sobre a partida de Jesus, que estava para se cumprir em Jerusalém.
 - Partida (a morte) é o assunto da conversa
 - Esplendor (brilho de Deus) é como eles aparecem
 - A morte de Jesus ia se cumprir em Jerusalém
+- É a mesma cena do monte, narrada por Lucas
 
 #### **Deuteronômio 34:5** - Moisés morreu em Moabe
 
@@ -673,6 +702,7 @@ têm saído pelo mundo.
 - Muitos falsos profetas saem pelo mundo
 - O critério é a procedência
 - Examinar os espíritos é dever
+- João escreve às comunidades cristãs
 
 #### **Lucas 16:22-31** - os mortos falam
 
