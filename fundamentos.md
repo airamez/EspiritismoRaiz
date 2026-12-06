@@ -16,8 +16,72 @@
 - É fundamental usar o `raciocínio crítico` e `valores morais` na interpretação
 - Nenhuma interpretação representará a verdade absoluta
 - Partimos do princípio que estamos errados, mas tentaremos errar o menos possível nas interpretações
-- Faremos o nosso melhor para extrair o máximo de conteúdo que possa nos ajudar
 
+## Espírito
+
+### Allan Kardec
+- Livro: Instruções práticas sobre as manifestações espíritas
+- Seção: Vocabulário espírita
+- Verbete: Espírito
+
+```
+No sentido especial da doutrina espírita, os Espíritos são
+os seres inteligentes da criação e povoam o universo, fora
+do mundo corpóreo.
+```
+
+### `Provérbios 20:27`
+
+```
+O espírito do homem é a lâmpada do SENHOR, e vasculha cada parte do seu ser.
+```
+
+### `Lucas 24:37-39`
+
+```
+Eles ficaram assustados e com medo, pensando que estavam vendo
+um espírito. Ele lhes disse: "Por que vocês estão perturbados
+e por que se levantam dúvidas no coração de vocês?
+Vejam as minhas mãos e os meus pés. Sou eu mesmo! Toquem-me
+e vejam; um espírito não tem carne nem ossos, como vocês estão
+vendo que eu tenho".
+```
+
+### `Atos 23:8-9`
+
+```
+(Os saduceus dizem que não há ressurreição nem anjos nem espíritos,
+mas os fariseus admitem todas essas coisas.)
+Houve um grande alvoroço, e alguns dos mestres da lei que eram
+fariseus se levantaram e começaram a discutir intensamente, dizendo:
+"Não encontramos nada de errado neste homem. Quem sabe se algum
+espírito ou anjo falou com ele?"
+```
+
+### `1 João 4:1`
+
+```
+Amados, não creiam em qualquer espírito, mas examinem os espíritos
+para ver se eles procedem de Deus, porque muitos falsos profetas
+têm saído pelo mundo.
+```
+
+### `João 3:6`
+
+```
+O que nasce da carne é carne, mas o que nasce do Espírito é espírito.
+```
+
+### `Lucas 1:17`
+
+```
+E irá adiante do Senhor, no espírito e no poder de Elias,
+para fazer voltar o coração dos pais a seus filhos
+e os desobedientes à sabedoria dos justos,
+para deixar um povo preparado para o Senhor".
+```
+
+>> Elias (profeta de Israel, séculos antes de João)
 
 ## Reencarnação
 
@@ -43,13 +107,7 @@ ou depois de um lapso de tempo mais ou menos longo,
 durante o qual o Espírito fica errante.
 Pode dar-se na Terra ou em outras esferas, mas sempre
 num corpo humano e jamais no de um animal.
-A reencarnação é progressiva ou estacionária:
-jamais é retrógrada.
 ```
-
-- O Espírito volta a viver num corpo
-- O corpo é novo, formado para essa vida
-- Não é o corpo antigo que torna a viver
 
 ### Possíveis referências à reencarnação
 
@@ -57,39 +115,40 @@ jamais é retrógrada.
 - Livro: Bíblia Sagrada, Nova Versão Internacional
 - Editora: Vida
 
-- João 9:2-3 - quem pecou, este homem ou seus pais
+- `João 9:2-3` - quem pecou, este homem ou seus pais
     - A pergunta supõe um pecado antes do nascimento
-- Malaquias 4:5-6 - Deus enviará o profeta Elias
+- `Malaquias 4:5-6` - Deus enviará o profeta Elias
     - Deus promete enviar Elias, profeta de séculos antes
-- Mateus 11:13-15 - este é o Elias que havia de vir
+- `Mateus 11:13-15` - este é o Elias que havia de vir
     - Jesus diz que João Batista é esse Elias
-- Mateus 17:10-13 - Elias já veio; entendem que é João
+- `Mateus 17:10-13` - Elias já veio; entendem que é João
     - Os discípulos entendem: Elias já veio em João
-- Lucas 1:17 - no espírito e no poder de Elias
+- `Lucas 1:17` - no espírito e no poder de Elias
     - João iria no espírito e no poder de Elias
-- João 1:21 - João responde que não é Elias
+- `João 1:21` - João responde que não é Elias
     - João nega ser Elias e nega ser o Profeta
-- 2 Reis 2:11 - Elias foi levado aos céus
+- `2 Reis 2:11` - Elias foi levado aos céus
     - Elias foi levado ao céu num redemoinho
-- Mateus 16:13-14 - João, Elias, Jeremias ou um profeta
+- `Mateus 16:13-14` - João, Elias, Jeremias ou um profeta
     - O povo explica Jesus como quem já viveu
-- Marcos 6:14-16 - Herodes: João ressuscitou
+- `Marcos 6:14-16` - Herodes: João ressuscitou
     - Herodes conclui que João morto ressuscitou
-- Lucas 9:7-8 - um profeta do passado voltou à vida
+- `Lucas 9:7-8` - um profeta do passado voltou à vida
     - Uma fala: um profeta antigo voltou à vida
-- João 3:3-8 - nascer de novo; água e Espírito
+- `João 3:3-8` - nascer de novo; água e Espírito
     - Nicodemos ouve nascer de novo como outro nascimento
-- Hebreus 9:27-28 - uma encarnação morre uma vez
+- `Hebreus 9:27-28` - uma encarnação morre uma vez
     - Morrer uma vez cabe à encarnação, não ao espírito
+- `João 12:32` - atrairei todos a mim
+    - Jesus diz que atrairá todos a si
+- `João 3:16-17` - o mundo salvo, não condenado
+    - O Filho veio salvar o mundo, não condená-lo
+- `1 João 2:1-2` - pelos pecados de todo o mundo
+    - O perdão alcança os pecados de todo o mundo
+- `Mateus 25:34, 41, 46` - reino e fogo eterno
+    - O mesmo Jesus separa vida eterna e castigo
 
 #### `João 9:2-3` - a pergunta dos discípulos
-
-- Jesus vê um homem cego de nascença
-- Os discípulos perguntam de quem foi o pecado
-
-- Nova Versão Internacional
-- Livro: João
-- Capítulo 9, versículos 2-3
 
 ```
 Seus discípulos lhe perguntaram: "Mestre, quem pecou: este homem
@@ -97,7 +156,8 @@ ou seus pais, para que ele nascesse cego?"
 Disse Jesus: "Nem ele nem seus pais pecaram, mas isto aconteceu
 para que a obra de Deus se manifestasse na vida dele."
 ```
-
+- Jesus vê um homem cego de nascença
+- Os discípulos perguntam de quem foi o pecado
 - O homem já nasceu cego
 - Se o pecado foi dele, foi antes deste nascimento
 - A pergunta só cabe se uma vida anterior era pensável
@@ -107,31 +167,18 @@ para que a obra de Deus se manifestasse na vida dele."
 
 #### `Malaquias 4:5-6` - Deus enviará o profeta Elias
 
-- O profeta (mensageiro de Deus) anuncia o envio de Elias
-- O envio é antes do grande dia do SENHOR
-
-- Nova Versão Internacional
-- Livro: Malaquias
-- Capítulo 4, versículos 5-6
-
 ```
 "Vejam, eu enviarei a vocês o profeta Elias antes do grande
 e temível dia do SENHOR. Ele fará com que os corações dos pais
 se voltem para seus filhos, e os corações dos filhos para seus
 pais; do contrário, eu virei e castigarei a terra com maldição."
 ```
-
-- SENHOR (em maiúsculas, o nome de Deus)
+- O profeta anuncia o envio de Elias
+- O envio é antes do grande dia do SENHOR
 - Elias fará os pais e os filhos voltarem uns aos outros
 - A promessa nomeia Elias, o profeta de séculos antes
 
 #### `Mateus 11:13-15` - este é o Elias que havia de vir
-
-- Jesus aplica a promessa a João Batista (o que batizava)
-
-- Nova Versão Internacional
-- Livro: Mateus
-- Capítulo 11, versículos 13-15
 
 ```
 Pois todos os Profetas e a Lei profetizaram até João.
@@ -139,6 +186,7 @@ E se vocês quiserem aceitar, este é o Elias que havia de vir.
 Aquele que tem ouvidos, ouça!
 ```
 
+- Jesus aplica a promessa a João Batista
 - A frase de Jesus identifica: este é o Elias
 - O grego de Mateus 11:14 é αὐτός ἐστιν Ἠλίας
 - "Este é Elias", o que havia de vir
@@ -147,17 +195,6 @@ Aquele que tem ouvidos, ouça!
 - Jesus identifica João com Elias
 
 #### `Mateus 17:10-13` - Elias já veio
-
-- A cena vem depois de Moisés e Elias aparecerem no monte
-- Os discípulos perguntam pela vinda de Elias
-- Jesus responde que Elias já veio
-- Eles entendem que ele fala de João Batista
-- Mestres da lei (estudiosos da lei de Moisés)
-- Filho do homem (Jesus falando de si mesmo)
-
-- Nova Versão Internacional
-- Livro: Mateus
-- Capítulo 17, versículos 10-13
 
 ```
 Os discípulos lhe perguntaram: "Então, por que os mestres da lei
@@ -170,16 +207,16 @@ Então os discípulos entenderam que era de João Batista que ele
 tinha falado.
 ```
 
+- A cena vem depois de Moisés e Elias aparecerem no monte
+- Os discípulos perguntam pela vinda de Elias
+- Jesus responde que Elias já veio
+- Eles entendem que ele fala de João Batista
+- Mestres da lei (estudiosos da lei de Moisés)
+- Filho do homem (Jesus falando de si mesmo)
 - Elias já veio, e eles não o reconheceram
 - Os discípulos entendem: é João Batista
 
 #### `Lucas 1:17` - no espírito e no poder de Elias
-
-- O anjo fala a Zacarias, antes do nascimento de João
-
-- Nova Versão Internacional
-- Livro: Lucas
-- Capítulo 1, versículo 17
 
 ```
 E irá adiante do Senhor, no espírito e no poder de Elias,
@@ -188,126 +225,12 @@ e os desobedientes à sabedoria dos justos,
 para deixar um povo preparado para o Senhor".
 ```
 
+- O anjo fala a Zacarias, antes do nascimento de João
 - O grego é ἐν πνεύματι καὶ δυνάμει Ἠλίου
 - "No espírito e no poder de Elias"
 - A frase descreve o modo como João iria adiante do Senhor
 
-#### `João 1:21` - João responde que não é Elias
-
-- Sacerdotes (padres do templo de Israel) vão a João
-- Levitas (auxiliares do culto, da tribo de Levi) vão junto
-- Perguntam a João quem ele é
-
-- Nova Versão Internacional
-- Livro: João
-- Capítulo 1, versículo 21
-
-```
-Perguntaram-lhe: "E então, quem é você? É Elias?"
-Ele disse: "Não sou". "É o Profeta?"
-Ele respondeu: "Não".
-```
-
-- João responde que não é Elias
-- Também responde que não é o Profeta
-
-#### `2 Reis 2:11` - Elias foi levado aos céus
-
-- Nova Versão Internacional
-- Livro: 2 Reis
-- Capítulo 2, versículo 11
-
-```
-De repente, enquanto caminhavam e conversavam, apareceu um carro
-de fogo puxado por cavalos de fogo que os separou, e Elias foi
-levado aos céus num redemoinho.
-```
-
-- Elias foi levado aos céus
-- Redemoinho (vento que sobe girando)
-- O carro de fogo o separa e o leva para o céu
-
-#### `Mateus 16:13-14` - João, Elias, Jeremias ou um profeta
-
-- A volta de quem já viveu servia para explicar Jesus
-- Jesus pergunta o que os outros dizem dele
-
-- Nova Versão Internacional
-- Livro: Mateus
-- Capítulo 16, versículos 13-14
-
-```
-Chegando Jesus à região de Cesareia de Filipe, perguntou aos seus
-discípulos: "Quem os outros dizem que o Filho do homem é?"
-Eles responderam: "Alguns dizem que é João Batista; outros, Elias;
-e, ainda outros, Jeremias ou um dos profetas".
-```
-
-- Cesareia de Filipe (cidade ao norte de Israel)
-- João Batista já tinha sido morto
-- Elias e Jeremias são profetas de séculos antes
-- Um dos profetas também já tinha morrido
-- Pôr Jesus no lugar deles é falar de um retorno
-- Jesus segue e pergunta quem os discípulos dizem que ele é
-
-#### `Marcos 6:14-16` - Herodes: João ressuscitou
-
-- Herodes ouve o que o povo diz de Jesus
-- O nome de Jesus já era bem conhecido
-
-- Nova Versão Internacional
-- Livro: Marcos
-- Capítulo 6, versículos 14-16
-
-```
-O rei Herodes ouviu falar dessas coisas, pois o nome de Jesus havia
-se tornado bem conhecido. Algumas pessoas estavam dizendo:
-"João Batista ressuscitou dos mortos! Por isso estão operando
-nele poderes milagrosos".
-Outros diziam: "Ele é Elias".
-E ainda outros afirmavam: "Ele é um profeta, como um dos antigos
-profetas".
-Mas, quando Herodes ouviu essas coisas, disse: "João, o homem
-a quem decapitei, ressuscitou dos mortos!"
-```
-
-- Decapitar é como Herodes matou João
-- Herodes conclui que esse João ressuscitou
-- Outros dizem que Jesus é Elias
-- Outros, um profeta como os antigos
-- As leituras explicam Jesus por quem já viveu
-
-#### `Lucas 9:7-8` - um profeta do passado voltou à vida
-
-- Herodes ouve o que estava acontecendo
-- As falas do povo o deixam perplexo
-
-- Nova Versão Internacional
-- Livro: Lucas
-- Capítulo 9, versículos 7-8
-
-```
-Herodes, o tetrarca, ouviu falar de tudo o que estava acontecendo
-e ficou perplexo, porque algumas pessoas estavam dizendo que João
-tinha ressuscitado dos mortos; outros, que Elias tinha aparecido;
-e ainda outros, que um dos profetas do passado tinha voltado à vida.
-```
-
-- Tetrarca (governador de uma região) é o cargo de Herodes
-- Uma leitura: João ressuscitou dos mortos
-- Outra: Elias tinha aparecido
-- Outra: um profeta do passado voltou à vida
-- "Voltou à vida" diz o retorno de quem já morreu
-
 #### `João 3:3-8` - nascer de novo
-
-- Nicodemos (autoridade judaica) ouve "nascer de novo"
-- Ele entende isso como outro nascimento
-- Jesus responde com a água e o Espírito
-
-- Nova Versão Internacional
-- Livro: João
-- Capítulo 3, versículos 3-8
 
 ```
 Em resposta, Jesus declarou: "Digo a verdade: Ninguém pode ver
@@ -324,6 +247,9 @@ de onde vem nem para onde vai. Assim acontece com todos
 os nascidos do Espírito".
 ```
 
+- Nicodemos (autoridade judaica) ouve "nascer de novo"
+- Ele entende isso como outro nascimento
+- Jesus responde com a água e o Espírito
 - O grego ἄνωθεν cabe "de novo" e "do alto"
 - A NVI traz "nascer de novo"
 - Ventre (o útero da mãe) é o que Nicodemos imagina
@@ -332,93 +258,39 @@ os nascidos do Espírito".
 - O vento sopra onde quer, e assim é quem nasce do Espírito
 - O retorno em outra vida está nos casos de Elias e do cego
 
-#### `Hebreus 9:27-28` - uma encarnação morre uma vez
-
-- O texto mais citado contra o retorno fala do homem
-
-- Nova Versão Internacional
-- Livro: Hebreus
-- Capítulo 9, versículos 27-28
+#### `João 3:16-17` - o mundo salvo, não condenado
 
 ```
-Da mesma forma, como o homem está destinado a morrer uma só vez
-e depois disso enfrentar o juízo, assim também Cristo foi oferecido
-em sacrifício uma única vez, para tirar os pecados de muitos;
-e aparecerá segunda vez, não para tirar o pecado, mas para trazer
-salvação aos que o aguardam.
+"Porque Deus tanto amou o mundo que deu o seu Filho Unigênito,
+para que todo o que nele crer não pereça, mas tenha a vida eterna.
+Pois Deus enviou o seu Filho ao mundo, não para condenar o mundo,
+mas para que este fosse salvo por meio dele.
 ```
 
-- O versículo põe uma morte e, depois, o juízo (julgamento)
-- O sujeito é o homem, a encarnação de uma vida
-- Morrer uma só vez cabe a essa encarnação
-- O espírito não é quem morre nessa frase
-- O grego é τοῖς ἀνθρώποις: os homens
-- A comparação é com o sacrifício único de Cristo
-- Cristo foi oferecido uma vez e aparecerá segunda vez
-- Mateus 11:14 continua no Evangelho
-- Este é o Elias que havia de vir
+### Referência contrárias a Reencarnação
 
-### Contraponto
-
-- Passagens lidas como evidência de que não há reencarnação
-- O peso de cada uma é o que o próprio texto diz
-- Ficam ao lado das referências acima
-
-#### Onde o texto pesa contra o retorno
-
-- Hebreus 9:27 - morrer uma só vez e, depois, o juízo
-- 2 Samuel 12:23 - eu irei até ela; ela não voltará
-- Jó 7:9-10 - quem desce à sepultura não volta
-- Jó 14:10-12 - o homem se deita e não se levanta
-- Salmos 78:39 - brisa passageira que não retorna
-- Eclesiastes 9:5-6 - sem parte debaixo do sol
-- Eclesiastes 12:7 - o espírito volta a Deus
-- Lucas 23:43 - hoje estará comigo no paraíso
-- João 5:28-29 - ressurreição para a vida ou a condenação
-- Daniel 12:2 - acordar para a vida ou para o desprezo
-- 2 Coríntios 5:8-10 - deixar o corpo e o tribunal
+- `Hebreus 9:27` - morrer uma só vez e, depois, o juízo
+- `2 Samuel 12:23` - eu irei até ela; ela não voltará
+- `Jó 7:9-10` - quem desce à sepultura não volta
+- `Jó 14:10-12` - o homem se deita e não se levanta
+- `Salmos 78:39` - brisa passageira que não retorna
+- `Eclesiastes 9:5-6` - sem parte debaixo do sol
+- `Eclesiastes 12:7` - o espírito volta a Deus
+- `Lucas 23:43` - hoje estará comigo no paraíso
+- `João 5:28-29` - ressurreição para a vida ou a condenação
+- `Daniel 12:2` - acordar para a vida ou para o desprezo
+- `2 Coríntios 5:8-10` - deixar o corpo e o tribunal
 
 #### `Hebreus 9:27` - uma morte e, depois, o juízo
-
-- É a frase mais usada contra a reencarnação
-
-- Nova Versão Internacional
-- Livro: Hebreus
-- Capítulo 9, versículo 27
 
 ```
 Da mesma forma, como o homem está destinado a morrer uma só vez
 e depois disso enfrentar o juízo,
 ```
 
-- Lido assim, há uma morte e, em seguida, o juízo
-- O versículo não descreve outra vida na terra
-- Hebreus 9:27-28 lê o homem como uma encarnação
-
-#### `2 Samuel 12:23` - ela não voltará para mim
-
-- O filho de Davi já tinha morrido
-- Jejuar (ficar sem comer) era o luto de Davi
-
-- Nova Versão Internacional
-- Livro: 2 Samuel
-- Capítulo 12, versículo 23
-
-```
-Mas agora que ela morreu, por que deveria jejuar?
-Poderia eu trazê-la de volta à vida?
-Eu irei até ela, mas ela não voltará para mim".
-```
-
-- Davi diz que irá até a criança
-- A criança não voltará para ele
-- O morto não retorna a esta vida
+>> A reencação é o retorno do espírito, não do homem
 
 #### `Jó 7:9-10` - quem desce à sepultura não volta
-
-- Nova Versão Internacional
-- Livro: Jó
-- Capítulo 7, versículos 9-10
 
 ```
 Assim como a nuvem se esvai e desaparece,
@@ -427,14 +299,9 @@ Nunca mais voltará ao seu lar;
 a sua habitação não mais o conhecerá.
 ```
 
-- Quem desce à sepultura não volta
-- Não volta ao lar, e a casa não o conhece
+>> A reencação é o retorno do espírito, não do homem
 
 #### `Jó 14:10-12` - o homem se deita e não se levanta
-
-- Nova Versão Internacional
-- Livro: Jó
-- Capítulo 14, versículos 10-12
 
 ```
 Mas o homem morre e morto permanece; dá o último suspiro
@@ -451,10 +318,6 @@ do seu sono.
 
 #### `Salmos 78:39` - brisa passageira que não retorna
 
-- Nova Versão Internacional
-- Livro: Salmos
-- Capítulo 78, versículo 39
-
 ```
 Lembrou-se de que eram meros mortais,
 brisa passageira que não retorna.
@@ -463,10 +326,6 @@ brisa passageira que não retorna.
 - O mortal é brisa que não retorna
 
 #### `Eclesiastes 9:5-6` - sem parte debaixo do sol
-
-- Nova Versão Internacional
-- Livro: Eclesiastes
-- Capítulo 9, versículos 5-6
 
 ```
 Pois os vivos sabem que morrerão, mas os mortos nada sabem;
@@ -481,10 +340,6 @@ do que acontece debaixo do sol.
 
 #### `Eclesiastes 12:7` - o espírito volta a Deus
 
-- Nova Versão Internacional
-- Livro: Eclesiastes
-- Capítulo 12, versículo 7
-
 ```
 o pó volte à terra, de onde veio,
 e o espírito volte a Deus, que o deu.
@@ -495,10 +350,6 @@ e o espírito volte a Deus, que o deu.
 - O destino do espírito, na frase, é Deus
 
 #### `Lucas 23:43` - hoje estará comigo no paraíso
-
-- Nova Versão Internacional
-- Livro: Lucas
-- Capítulo 23, versículo 43
 
 ```
 Jesus lhe respondeu: "Eu garanto: Hoje você estará comigo
@@ -512,10 +363,6 @@ no paraíso".
 
 #### `João 5:28-29` - ressurreição para a vida ou a condenação
 
-- Nova Versão Internacional
-- Livro: João
-- Capítulo 5, versículos 28-29
-
 ```
 "Não fiquem admirados com isto, pois está chegando a hora
 em que todos os que estiverem nos túmulos ouvirão a sua voz
@@ -528,10 +375,6 @@ e os que fizeram o mal ressuscitarão para serem condenados."
 
 #### `Daniel 12:2` - acordar para a vida ou para o desprezo
 
-- Nova Versão Internacional
-- Livro: Daniel
-- Capítulo 12, versículo 2
-
 ```
 Multidões que dormem no pó da terra acordarão: uns para a vida
 eterna, outros para a vergonha, para o desprezo eterno.
@@ -541,10 +384,6 @@ eterna, outros para a vergonha, para o desprezo eterno.
 - Uns para a vida eterna, outros para o desprezo eterno
 
 #### `2 Coríntios 5:8-10` - deixar o corpo e o tribunal
-
-- Nova Versão Internacional
-- Livro: 2 Coríntios
-- Capítulo 5, versículos 8-10
 
 ```
 Temos, pois, confiança e preferimos estar ausentes do corpo
