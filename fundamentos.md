@@ -3,19 +3,23 @@
 - Este capítulo aborda dois fundamentos do espiritismo
     - A reencarnação
     - E a comunicação com os espíritos
-- Os dois já existiam antes da codificação
+- Os dois são partes de muitas religiões
+- Praticamente todas a civilizações e religiões possuem menções a ambos
 - Eles também estão presentes na Bíblia
-- A Bíblia não usa a palavra "reencarnação"
+- A Bíblia não usa a palavra `"reencarnação"`
 - O que ela registra é o retorno de quem já viveu
 - E a conversa do vivo com quem morreu
 
 >>**ATENÇÃO**
 
-- Vale ressaltar que a leitura das referncias não deve ser literal
-- Isso vale para a Bíblia e para qualquer outra fonte de inspiração religiosa
+- Vale ressaltar que a interpretação das referências não deve ser literal
+- Isso vale para a Bíblia e para qualquer fonte de inspiração religiosa
 - É fundamental usar o `raciocínio crítico` e `valores morais` na interpretação
-- Nenhuma interpretação representará a verdade absoluta
+- Não podemos assumir nenhuma interpretação como verdade absoluta
 - Partimos do princípio que estamos errados, mas tentaremos errar o menos possível nas interpretações
+- Sempre aplique os seus valores e crítica
+
+>> Sugestão: Não terceirize a interpretação ou aceite cegamente as interpretações da "palavra" de Deus, faz parte do nosso processo da nossa evolução
 
 ## Espírito
 
@@ -30,13 +34,13 @@ os seres inteligentes da criação e povoam o universo, fora
 do mundo corpóreo.
 ```
 
-### `Provérbios 20:27`
+### Provérbios 20:27
 
 ```
 O espírito do homem é a lâmpada do SENHOR, e vasculha cada parte do seu ser.
 ```
 
-### `Lucas 24:37-39`
+### Lucas 24:37-39
 
 ```
 Eles ficaram assustados e com medo, pensando que estavam vendo
@@ -47,7 +51,9 @@ e vejam; um espírito não tem carne nem ossos, como vocês estão
 vendo que eu tenho".
 ```
 
-### `Atos 23:8-9`
+>> Depois da ressurreição, Jesus aparece entre os discípulos
+
+### Atos 23:8-9
 
 ```
 (Os saduceus dizem que não há ressurreição nem anjos nem espíritos,
@@ -58,7 +64,15 @@ fariseus se levantaram e começaram a discutir intensamente, dizendo:
 espírito ou anjo falou com ele?"
 ```
 
-### `1 João 4:1`
+>> Saduceus e fariseus eram dois grupos entre os judeus
+- Saduceus eram o grupo ligado ao templo
+  - Aceitavam a Lei escrita de Moisés
+  - Negavam a ressurreição, os anjos e os espíritos
+- Fariseus eram mestres dedicados à Lei
+  - Guardavam também as tradições recebidas dos antigos
+  - Admitiam a ressurreição, os anjos e os espíritos
+
+### 1 João 4:1
 
 ```
 Amados, não creiam em qualquer espírito, mas examinem os espíritos
@@ -66,13 +80,19 @@ para ver se eles procedem de Deus, porque muitos falsos profetas
 têm saído pelo mundo.
 ```
 
-### `João 3:6`
+### João 3:6
 
 ```
 O que nasce da carne é carne, mas o que nasce do Espírito é espírito.
 ```
 
-### `Lucas 1:17`
+>> Jesus fala com Nicodemos sobre nascer de novo
+- Nicodemos (autoridade judaica) pergunta como um velho nasce outra vez
+- Jesus responde: nascer da água e do Espírito
+- O que nasce da carne é carne
+- O que nasce do Espírito é espírito
+
+### Lucas 1:17
 
 ```
 E irá adiante do Senhor, no espírito e no poder de Elias,
@@ -148,7 +168,7 @@ num corpo humano e jamais no de um animal.
 - `Mateus 25:34, 41, 46` - reino e fogo eterno
     - O mesmo Jesus separa vida eterna e castigo
 
-#### `João 9:2-3` - a pergunta dos discípulos
+#### **João 9:2-3** - a pergunta dos discípulos
 
 ```
 Seus discípulos lhe perguntaram: "Mestre, quem pecou: este homem
@@ -165,7 +185,7 @@ para que a obra de Deus se manifestasse na vida dele."
 - Nesta cegueira a obra de Deus se manifesta
 - A resposta trata da causa desta cegueira
 
-#### `Malaquias 4:5-6` - Deus enviará o profeta Elias
+#### **Malaquias 4:5-6** - Deus enviará o profeta Elias
 
 ```
 "Vejam, eu enviarei a vocês o profeta Elias antes do grande
@@ -178,7 +198,7 @@ pais; do contrário, eu virei e castigarei a terra com maldição."
 - Elias fará os pais e os filhos voltarem uns aos outros
 - A promessa nomeia Elias, o profeta de séculos antes
 
-#### `Mateus 11:13-15` - este é o Elias que havia de vir
+#### **Mateus 11:13-15** - este é o Elias que havia de vir
 
 ```
 Pois todos os Profetas e a Lei profetizaram até João.
@@ -188,13 +208,12 @@ Aquele que tem ouvidos, ouça!
 
 - Jesus aplica a promessa a João Batista
 - A frase de Jesus identifica: este é o Elias
-- O grego de Mateus 11:14 é αὐτός ἐστιν Ἠλίας
 - "Este é Elias", o que havia de vir
 - João é outro homem, filho de Zacarias e Isabel
 - Elias é o profeta de séculos antes
 - Jesus identifica João com Elias
 
-#### `Mateus 17:10-13` - Elias já veio
+#### **Mateus 17:10-13** - Elias já veio
 
 ```
 Os discípulos lhe perguntaram: "Então, por que os mestres da lei
@@ -216,7 +235,7 @@ tinha falado.
 - Elias já veio, e eles não o reconheceram
 - Os discípulos entendem: é João Batista
 
-#### `Lucas 1:17` - no espírito e no poder de Elias
+#### **Lucas 1:17** - no espírito e no poder de Elias
 
 ```
 E irá adiante do Senhor, no espírito e no poder de Elias,
@@ -226,11 +245,10 @@ para deixar um povo preparado para o Senhor".
 ```
 
 - O anjo fala a Zacarias, antes do nascimento de João
-- O grego é ἐν πνεύματι καὶ δυνάμει Ἠλίου
 - "No espírito e no poder de Elias"
 - A frase descreve o modo como João iria adiante do Senhor
 
-#### `João 3:3-8` - nascer de novo
+#### **João 3:3-8** - nascer de novo
 
 ```
 Em resposta, Jesus declarou: "Digo a verdade: Ninguém pode ver
@@ -247,18 +265,7 @@ de onde vem nem para onde vai. Assim acontece com todos
 os nascidos do Espírito".
 ```
 
-- Nicodemos (autoridade judaica) ouve "nascer de novo"
-- Ele entende isso como outro nascimento
-- Jesus responde com a água e o Espírito
-- O grego ἄνωθεν cabe "de novo" e "do alto"
-- A NVI traz "nascer de novo"
-- Ventre (o útero da mãe) é o que Nicodemos imagina
-- Nicodemos pensa num segundo nascimento na carne
-- A resposta de Jesus é nascer da água e do Espírito
-- O vento sopra onde quer, e assim é quem nasce do Espírito
-- O retorno em outra vida está nos casos de Elias e do cego
-
-#### `João 3:16-17` - o mundo salvo, não condenado
+#### **João 3:16-17** - o mundo salvo, não condenado
 
 ```
 "Porque Deus tanto amou o mundo que deu o seu Filho Unigênito,
@@ -281,7 +288,7 @@ mas para que este fosse salvo por meio dele.
 - `Daniel 12:2` - acordar para a vida ou para o desprezo
 - `2 Coríntios 5:8-10` - deixar o corpo e o tribunal
 
-#### `Hebreus 9:27` - uma morte e, depois, o juízo
+#### **Hebreus 9:27** - uma morte e, depois, o juízo
 
 ```
 Da mesma forma, como o homem está destinado a morrer uma só vez
@@ -290,7 +297,7 @@ e depois disso enfrentar o juízo,
 
 >> A reencação é o retorno do espírito, não do homem
 
-#### `Jó 7:9-10` - quem desce à sepultura não volta
+#### **Jó 7:9-10** - quem desce à sepultura não volta
 
 ```
 Assim como a nuvem se esvai e desaparece,
@@ -301,7 +308,7 @@ a sua habitação não mais o conhecerá.
 
 >> A reencação é o retorno do espírito, não do homem
 
-#### `Jó 14:10-12` - o homem se deita e não se levanta
+#### **Jó 14:10-12** - o homem se deita e não se levanta
 
 ```
 Mas o homem morre e morto permanece; dá o último suspiro
@@ -316,7 +323,7 @@ do seu sono.
 - O homem se deita e não se levanta
 - Ele não acorda enquanto os céus existirem
 
-#### `Salmos 78:39` - brisa passageira que não retorna
+#### **Salmos 78:39** - brisa passageira que não retorna
 
 ```
 Lembrou-se de que eram meros mortais,
@@ -325,7 +332,7 @@ brisa passageira que não retorna.
 
 - O mortal é brisa que não retorna
 
-#### `Eclesiastes 9:5-6` - sem parte debaixo do sol
+#### **Eclesiastes 9:5-6** - sem parte debaixo do sol
 
 ```
 Pois os vivos sabem que morrerão, mas os mortos nada sabem;
@@ -338,7 +345,7 @@ do que acontece debaixo do sol.
 - Nunca mais terão parte no que acontece debaixo do sol
 - O versículo também diz que os mortos nada sabem
 
-#### `Eclesiastes 12:7` - o espírito volta a Deus
+#### **Eclesiastes 12:7** - o espírito volta a Deus
 
 ```
 o pó volte à terra, de onde veio,
@@ -349,7 +356,7 @@ e o espírito volte a Deus, que o deu.
 - O espírito volta a Deus, que o deu
 - O destino do espírito, na frase, é Deus
 
-#### `Lucas 23:43` - hoje estará comigo no paraíso
+#### **Lucas 23:43** - hoje estará comigo no paraíso
 
 ```
 Jesus lhe respondeu: "Eu garanto: Hoje você estará comigo
@@ -361,7 +368,7 @@ no paraíso".
 - Esse destino é naquele mesmo dia
 - Não há outra vida na terra entre a morte e o paraíso
 
-#### `João 5:28-29` - ressurreição para a vida ou a condenação
+#### **João 5:28-29** - ressurreição para a vida ou a condenação
 
 ```
 "Não fiquem admirados com isto, pois está chegando a hora
@@ -373,7 +380,7 @@ e os que fizeram o mal ressuscitarão para serem condenados."
 - Os que estão nos túmulos ouvem e saem
 - O destino é a vida ou a condenação
 
-#### `Daniel 12:2` - acordar para a vida ou para o desprezo
+#### **Daniel 12:2** - acordar para a vida ou para o desprezo
 
 ```
 Multidões que dormem no pó da terra acordarão: uns para a vida
@@ -383,7 +390,7 @@ eterna, outros para a vergonha, para o desprezo eterno.
 - Os que dormem no pó acordam
 - Uns para a vida eterna, outros para o desprezo eterno
 
-#### `2 Coríntios 5:8-10` - deixar o corpo e o tribunal
+#### **2 Coríntios 5:8-10** - deixar o corpo e o tribunal
 
 ```
 Temos, pois, confiança e preferimos estar ausentes do corpo
@@ -407,7 +414,7 @@ do corpo, quer sejam boas quer sejam más.
 - Naquela época a consulta aos mortos era comum
 - Era prática das nações que viviam na terra
 - As pessoas exageravam nesse recurso
-- Usavam a consulta de forma fútil (sem um motivo sério)
+- Usavam a consulta de forma fútil (sem preparo ou um motivo sério)
 - A proibição de Moisés responde a esse uso
 
 - Deuteronômio 18:9 - não imitar as práticas das nações
@@ -415,11 +422,14 @@ do corpo, quer sejam boas quer sejam más.
 - Deuteronômio 18:14 - as nações dão ouvidos à magia
 - Levítico 19:31 - não recorrer aos médiuns
 
-#### `Deuteronômio 18:9` - não imitar as práticas das nações
+#### **Deuteronômio 18:9** - não imitar as práticas das nações
 
-- Nova Versão Internacional
-- Livro: Deuteronômio
-- Capítulo 18, versículo 9
+>> Deuteronômio significa segunda lei
+- É o quinto livro da Lei, o último dos cinco livros de Moisés.
+- O nome vem do grego: deuteros, segundo, e nomos, lei
+- Em hebraico o livro se chama Devarim, Palavras
+- É o quinto livro da Lei
+- Moisés repete a lei ao povo, antes da entrada na terra
 
 ```
 "Quando entrarem na terra que o SENHOR, o seu Deus, dá a vocês,
@@ -427,15 +437,14 @@ não procurem imitar as coisas repugnantes que as nações
 de lá praticam.
 ```
 
-- A ordem é não imitar o que as nações praticam
+- Este versículo abre a proibição
+- A ordem é não imitar as nações ao entrar na terra
 - Repugnantes (práticas que Deus rejeita)
-- Essas práticas eram comuns na terra
+- Quais práticas, o versículo ainda não diz
+- Deuteronômio 18:10-12 nomeia médium, espíritos e mortos
+- Nada nessa frase fala de voltar a viver
 
-#### `Deuteronômio 18:10-12` - médium, espíritos e os mortos
-
-- Nova Versão Internacional
-- Livro: Deuteronômio
-- Capítulo 18, versículos 10-12
+#### **Deuteronômio 18:10-12** - médium, espíritos e os mortos
 
 ```
 Não permitam que se ache alguém no meio de vocês que queime
@@ -455,11 +464,7 @@ o seu Deus, vai expulsar aquelas nações da presença de vocês.
 - Abominação (prática que Deus rejeita)
 - A lista existe porque a consulta existia
 
-#### `Deuteronômio 18:14` - as nações dão ouvidos à magia
-
-- Nova Versão Internacional
-- Livro: Deuteronômio
-- Capítulo 18, versículo 14
+#### **Deuteronômio 18:14** - as nações dão ouvidos à magia
 
 ```
 "As nações que vocês vão expulsar dão ouvidos aos que praticam
@@ -470,11 +475,7 @@ não permitiu tais práticas.
 - As nações davam ouvidos à magia e à adivinhação
 - Ao povo de Israel o SENHOR não permitiu essas práticas
 
-#### `Levítico 19:31` - não recorrer aos médiuns
-
-- Nova Versão Internacional
-- Livro: Levítico
-- Capítulo 19, versículo 31
+#### **Levítico 19:31** - não recorrer aos médiuns
 
 ```
 "Não recorram aos médiuns nem busquem a quem consulta espíritos,
@@ -500,26 +501,18 @@ o Deus de vocês."
 - Lucas 16:22-31 - depois da morte, eles falam
 
 
-#### `1 Samuel 28:3, 11-19` - Samuel fala
+#### **1 Samuel 28:3, 11-19** - Samuel fala
 
 - Samuel já tinha morrido e sido sepultado
 - Saul manda buscar quem invoca espíritos
 - A mulher faz subir Samuel
 - Samuel fala, e o que ele diz se cumpre
 
-- Nova Versão Internacional
-- Livro: 1 Samuel
-- Capítulo 28, versículo 3
-
 ```
 Samuel já havia morrido, e todo o Israel o havia pranteado
 e sepultado em Ramá, sua cidade natal. Saul havia expulsado
 do país os médiuns e os que consultavam espíritos.
 ```
-
-- Nova Versão Internacional
-- Livro: 1 Samuel
-- Capítulo 28, versículos 11-19
 
 ```
 "Quem devo fazer subir?", perguntou a mulher.
@@ -563,11 +556,7 @@ entregará o exército de Israel nas mãos dos filisteus".
 - Ele diz que amanhã Saul e os filhos estarão com ele
 - A comunicação está narrada como fato
 
-#### `Isaías 8:19-20` - os mortos em favor dos vivos
-
-- Nova Versão Internacional
-- Livro: Isaías
-- Capítulo 8, versículos 19-20
+#### **Isaías 8:19-20** - os mortos em favor dos vivos
 
 ```
 Quando disserem a vocês: "Procurem um médium ou alguém que consulte
@@ -580,11 +569,7 @@ vocês jamais verão a luz!
 - A consulta pede aos mortos em favor dos vivos
 - A resposta pedida é a lei e os mandamentos
 
-#### `1 Crônicas 10:13-14` - Saul consultou a médium
-
-- Nova Versão Internacional
-- Livro: 1 Crônicas
-- Capítulo 10, versículos 13-14
+#### **1 Crônicas 10:13-14** - Saul consultou a médium
 
 ```
 Saul morreu dessa forma porque foi infiel ao SENHOR, não foi
@@ -599,14 +584,10 @@ filho de Jessé.
 - 1 Samuel 28 narra essa consulta
 - Nela Samuel fala e confirma a palavra do SENHOR
 
-#### `Mateus 17:3` - Moisés e Elias conversam com Jesus
+#### **Mateus 17:3** - Moisés e Elias conversam com Jesus
 
 - Moisés e Elias aparecem e conversam com Jesus
 - Pedro, Tiago e João estão presentes
-
-- Nova Versão Internacional
-- Livro: Mateus
-- Capítulo 17, versículo 3
 
 ```
 Naquele mesmo momento, apareceram diante deles Moisés e Elias,
@@ -616,11 +597,7 @@ conversando com Jesus.
 - A conversa é aberta, diante de três discípulos
 - Elias tinha sido levado aos céus
 
-#### `Lucas 9:30-31` - falam da partida de Jesus
-
-- Nova Versão Internacional
-- Livro: Lucas
-- Capítulo 9, versículos 30-31
+#### **Lucas 9:30-31** - falam da partida de Jesus
 
 ```
 Surgiram dois homens que começaram a conversar com Jesus.
@@ -632,11 +609,7 @@ sobre a partida de Jesus, que estava para se cumprir em Jerusalém.
 - Esplendor (brilho de Deus) é como eles aparecem
 - A morte de Jesus ia se cumprir em Jerusalém
 
-#### `Deuteronômio 34:5` - Moisés morreu em Moabe
-
-- Nova Versão Internacional
-- Livro: Deuteronômio
-- Capítulo 34, versículo 5
+#### **Deuteronômio 34:5** - Moisés morreu em Moabe
 
 ```
 Moisés, o servo do SENHOR, morreu ali, em Moabe,
@@ -647,15 +620,11 @@ como o SENHOR dissera.
 - Moabe (terra ao lado de Israel)
 - Quem aparece no monte é esse Moisés, já morto
 
-#### `Lucas 24:37-39` - espírito, carne e ossos
+#### **Lucas 24:37-39** - espírito, carne e ossos
 
 - O ressuscitado aparece no meio dos discípulos
 - Eles pensam que estão vendo um espírito
 - Jesus usa essa diferença para se fazer reconhecer
-
-- Nova Versão Internacional
-- Livro: Lucas
-- Capítulo 24, versículos 37-39
 
 ```
 Eles ficaram assustados e com medo, pensando que estavam vendo
@@ -671,16 +640,12 @@ vendo que eu tenho".
 - Ele tem as mãos e os pés, e por isso não é um espírito
 - A frase trata o espírito como realidade conhecida
 
-#### `Atos 23:8-9` - um espírito ou um anjo falou com ele
+#### **Atos 23:8-9** - um espírito ou um anjo falou com ele
 
 - No Sinédrio (tribunal dos judeus) eles se dividem
 - Saduceus (negavam ressurreição, anjos e espíritos)
 - Fariseus (aceitavam ressurreição, anjos e espíritos)
 - Ressurreição (voltar a viver depois de morrer)
-
-- Nova Versão Internacional
-- Livro: Atos
-- Capítulo 23, versículos 8-9
 
 ```
 (Os saduceus dizem que não há ressurreição nem anjos nem espíritos,
@@ -694,11 +659,7 @@ espírito ou anjo falou com ele?"
 - Alvoroço (tumulto) é a discussão que se arma
 - A pergunta dos fariseus é se um espírito ou anjo falou
 
-#### `1 João 4:1` - examinem os espíritos
-
-- Nova Versão Internacional
-- Livro: 1 João
-- Capítulo 4, versículo 1
+#### **1 João 4:1** - examinem os espíritos
 
 ```
 Amados, não creiam em qualquer espírito, mas examinem os espíritos
@@ -713,15 +674,11 @@ têm saído pelo mundo.
 - O critério é a procedência
 - Examinar os espíritos é dever
 
-#### `Lucas 16:22-31` - os mortos falam
+#### **Lucas 16:22-31** - os mortos falam
 
 - Jesus conta o rico e Lázaro
 - Depois da morte, os dois estão conscientes
 - O rico fala com Abraão e pede um aviso aos vivos
-
-- Nova Versão Internacional
-- Livro: Lucas
-- Capítulo 16, versículos 22-31
 
 ```
 "Chegou o dia em que o mendigo morreu, e os anjos o levaram
