@@ -141,38 +141,15 @@ num corpo humano e jamais no de um animal.
 - Livro: Bíblia Sagrada, Nova Versão Internacional
 - Editora: Vida
 
-- `João 9:2-3` - quem pecou, este homem ou seus pais
-    - A pergunta supõe um pecado antes do nascimento
-- `Malaquias 4:5-6` - Deus enviará o profeta Elias
-    - Deus promete enviar Elias, profeta de séculos antes
-- `Mateus 11:13-15` - este é o Elias que havia de vir
-    - Jesus diz que João Batista é esse Elias
-- `Mateus 17:10-13` - Elias já veio; entendem que é João
-    - Os discípulos entendem: Elias já veio em João
-- `Lucas 1:17` - no espírito e no poder de Elias
-    - João iria no espírito e no poder de Elias
-- `João 1:21` - João responde que não é Elias
-    - João nega ser Elias e nega ser o Profeta
-- `2 Reis 2:11` - Elias foi levado aos céus
-    - Elias foi levado ao céu num redemoinho
-- `Mateus 16:13-14` - João, Elias, Jeremias ou um profeta
-    - O povo explica Jesus como quem já viveu
-- `Marcos 6:14-16` - Herodes: João ressuscitou
-    - Herodes conclui que João morto ressuscitou
-- `Lucas 9:7-8` - um profeta do passado voltou à vida
-    - Uma fala: um profeta antigo voltou à vida
-- `João 3:3-8` - nascer de novo; água e Espírito
-    - Nicodemos ouve nascer de novo como outro nascimento
-- `Hebreus 9:27-28` - uma encarnação morre uma vez
-    - Morrer uma vez cabe à encarnação, não ao espírito
-- `João 12:32` - atrairei todos a mim
-    - Jesus diz que atrairá todos a si
-- `João 3:16-17` - o mundo salvo, não condenado
-    - O Filho veio salvar o mundo, não condená-lo
-- `1 João 2:1-2` - pelos pecados de todo o mundo
-    - O perdão alcança os pecados de todo o mundo
-- `Mateus 25:34, 41, 46` - reino e fogo eterno
-    - O mesmo Jesus separa vida eterna e castigo
+| Passagem | No texto | Contexto |
+| --- | --- | --- |
+| João 9:2-3 | quem pecou, este homem ou seus pais | A pergunta supõe um pecado antes do nascimento |
+| Malaquias 4:5-6 | Deus enviará o profeta Elias | Deus promete enviar Elias, profeta de séculos antes |
+| Mateus 11:13-15 | este é o Elias que havia de vir | Jesus diz que João Batista é esse Elias |
+| Mateus 17:10-13 | Elias já veio; entendem que é João | Os discípulos entendem: Elias já veio em João |
+| Lucas 1:17 | no espírito e no poder de Elias | João iria no espírito e no poder de Elias |
+| João 3:3-8 | nascer de novo; água e Espírito | Nicodemos ouve nascer de novo como outro nascimento |
+| João 3:16-17 | o mundo salvo, não condenado | O Filho veio salvar o mundo, não condená-lo |
 
 #### **João 9:2-3** - a pergunta dos discípulos
 
@@ -285,21 +262,27 @@ Pois Deus enviou o seu Filho ao mundo, não para condenar o mundo,
 mas para que este fosse salvo por meio dele.
 ```
 
-- Jesus continua a mesma conversa com Nicodemos
+- Jesus ainda fala com Nicodemos, em João 3
+- É a conversa que começou no nascer de novo
+- O envio do Filho tem um fim: salvar o mundo
+- A vida eterna, na frase, é de quem crê
+- A frase não fecha o destino de quem ainda não creu
+- Podemos imaginar que mais de uma vida seja necessária a salvação
 
 ### Referência contrárias a Reencarnação
 
-- `Hebreus 9:27` - morrer uma só vez e, depois, o juízo
-- `2 Samuel 12:23` - eu irei até ela; ela não voltará
-- `Jó 7:9-10` - quem desce à sepultura não volta
-- `Jó 14:10-12` - o homem se deita e não se levanta
-- `Salmos 78:39` - brisa passageira que não retorna
-- `Eclesiastes 9:5-6` - sem parte debaixo do sol
-- `Eclesiastes 12:7` - o espírito volta a Deus
-- `Lucas 23:43` - hoje estará comigo no paraíso
-- `João 5:28-29` - ressurreição para a vida ou a condenação
-- `Daniel 12:2` - acordar para a vida ou para o desprezo
-- `2 Coríntios 5:8-10` - deixar o corpo e o tribunal
+| Passagem | No texto | Contexto |
+| --- | --- | --- |
+| Hebreus 9:27 | morrer uma só vez e, depois, o juízo | Uma morte do homem, e o juízo em seguida |
+| Jó 7:9-10 | quem desce à sepultura não volta | A volta negada é ao lar e à casa desta vida |
+| Jó 14:10-12 | o homem se deita e não se levanta | Jó não vê o homem acordar de novo nesta terra |
+| Salmos 78:39 | brisa passageira que não retorna | O salmo lembra uma geração que morreu e não voltou |
+| Eclesiastes 9:5-6 | sem parte debaixo do sol | Vistos daqui, os mortos não participam mais desta vida |
+| Eclesiastes 12:7 | o espírito volta a Deus | O pó vai à terra e o espírito volta a Deus, que o deu |
+| Lucas 23:43 | hoje estará comigo no paraíso | Jesus põe o paraíso naquele dia, sem nova vida na terra |
+| João 5:28-29 | ressurreição para a vida ou a condenação | A saída do túmulo já separa vida e condenação |
+| Daniel 12:2 | acordar para a vida ou para o desprezo | O acordar separa vida eterna e desprezo eterno |
+| 2 Coríntios 5:8-10 | deixar o corpo e o tribunal | Fora do corpo, a pessoa está com o Senhor, diante do tribunal |
 
 #### **Hebreus 9:27** - uma morte e, depois, o juízo
 
@@ -308,8 +291,24 @@ Da mesma forma, como o homem está destinado a morrer uma só vez
 e depois disso enfrentar o juízo,
 ```
 
->> A reencação é o retorno do espírito, não do homem
-- A carta fala do sacrifício de Cristo
+- Este trecho está na carta aos Hebreus, capítulo 9, versículo 27.
+- A frase não abre um assunto novo. Ela entra no meio de uma comparação.
+- A carta explica o sacrifício de Cristo a partir do culto antigo de Israel.
+- Naquele culto, o sumo sacerdote, chefe dos sacerdotes, entrava no santuário uma vez por ano.
+- Ele levava sangue de animais, oferecido por si e pelo povo.
+- A carta diz que Cristo não se oferece desse modo, repetidas vezes.
+- Se a oferta tivesse de se repetir, ele precisaria sofrer muitas vezes, desde o começo do mundo.
+- O que ela afirma é outro caminho: ele já apareceu uma vez, para anular o pecado pelo sacrifício de si mesmo.
+- A conclusão sai da própria carta, no versículo 26, a frase imediatamente anterior.
+- Ela diz: "Mas agora ele apareceu uma vez por todas no fim dos tempos, para aniquilar o pecado mediante o sacrifício de si mesmo."
+- "Agora" e "apareceu" põem essa vinda no tempo de quem escreve. Ela já ocorreu.
+- A mesma frase contrapõe esse fim a "desde o começo do mundo": do início do mundo até a vinda dele.
+- O versículo 28 muda o tempo do verbo: "aparecerá segunda vez".
+- Essa segunda vinda é que está no futuro. O "fim dos tempos" do versículo 26 não é ela.
+- Só depois disso vem o "Da mesma forma".
+- A comparação é esta: assim como o homem morre uma só vez e depois enfrenta o juízo, Cristo foi oferecido uma única vez.
+- O versículo 28 completa a frase que o 27 apenas começou.
+- Cristo aparecerá uma segunda vez, não para morrer de novo nem para tirar o pecado outra vez, mas para trazer salvação aos que o aguardam.
 
 #### **Jó 7:9-10** - quem desce à sepultura não volta
 
@@ -320,8 +319,12 @@ Nunca mais voltará ao seu lar;
 a sua habitação não mais o conhecerá.
 ```
 
->> A reencação é o retorno do espírito, não do homem
-- Jó fala, doente, sobre o homem que morre
+- O livro conta a história de Jó, um homem íntegro que perde os filhos, os bens e a saúde.
+- Satanás aflige Jó com feridas terríveis, da sola dos pés ao alto da cabeça, e três amigos vêm sentar-se com ele.
+- Depois de dias em silêncio, começa uma discussão sobre o motivo daquele sofrimento.
+- Esta fala é a resposta de Jó a Elifaz, um desses amigos, nos capítulos 6 e 7.
+- Jó descreve as noites sem sono e o próprio corpo, coberto de vermes, com a pele vertendo pus.
+- É nesse relato que ele diz que quem desce à sepultura não volta ao lar.
 
 #### **Jó 14:10-12** - o homem se deita e não se levanta
 
@@ -337,7 +340,8 @@ do seu sono.
 - O homem morre e morto permanece
 - O homem se deita e não se levanta
 - Ele não acorda enquanto os céus existirem
-- Jó segue na mesma conversa sobre a morte
+- Esta fala ainda é de Jó aos três amigos, mais adiante na mesma discussão.
+- Zofar já falou, e Jó responde de novo sobre o homem que morre e não acorda.
 
 #### **Salmos 78:39** - brisa passageira que não retorna
 
