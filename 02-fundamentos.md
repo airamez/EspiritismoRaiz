@@ -21,6 +21,33 @@
 
 >> **Sugestão**: Não terceirize a interpretação ou aceite cegamente as interpretações da "palavra" de Deus, faz parte do nosso processo de evolução a dedição, colaboração e estudo da mesma
 
+## Religiões pelo mundo
+
+- Reencarnação e comunicação com os espíritos aparecem em religiões
+  de vários continentes
+
+| Religião | Fiéis | Principais países | Reencarnação | Espíritos |
+| --- | --- | --- | --- | --- |
+| Cristianismo | 2,3 bilhões | Estados Unidos, Brasil, México, Filipinas, Rússia | Não | Não |
+| Islamismo | 2,0 bilhões | Indonésia, Paquistão, Índia, Bangladesh | Não | Não |
+| Budismo | 1,25 bilhão | China, Tailândia, Mianmar, Japão, Vietnã | Sim | Sim |
+| Hinduísmo | 1,2 bilhão | Índia, Nepal | Sim | Sim |
+| Siquismo | cerca de 25 milhões | Índia, Canadá, Reino Unido | Sim | Não |
+| Judaísmo | 14,8 milhões | Israel, Estados Unidos | Não | Não |
+| Jainismo | 4,5 milhões | Índia | Sim | Não |
+| Espiritismo | 3,3 milhões | Brasil | Sim | Sim |
+| Umbanda e candomblé | 1,8 milhão | Brasil | Sim | Sim |
+
+![Reencarnação](images/reencarnacao.jpg)
+
+![Comunicação com os espíritos](images/comunicacao-espiritos.jpg)
+
+- Fontes
+  - [Pew Research Center, panorama de 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/)
+  - [IBGE, Censo 2022](https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/43593-censo-2022-catolicos-seguem-em-queda-evangelicos-e-sem-religiao-crescem-no-pais)
+  - [Censo da Índia, 2011](https://www.pib.gov.in/newsite/printrelease.aspx?relid=126326)
+
+
 - [Espirito](/03-espirito.md)
 - [Comunicação com Espíritos](/04-comunicação.md)
 - [Reencarnação](/05-reencarnação.md)
