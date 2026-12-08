@@ -59,7 +59,6 @@
   - [Pew Research Center, hindus fora da Índia](https://www.pewresearch.org/religion/2026/11/18/the-future-of-the-global-hindu-population/)
   - [UNFPA, população da Índia em 2026](https://www.unfpa.org/sites/default/files/pub-pdf/swp26-en-v261113%28web%29pdf.pdf)
 
-
 ## Guerras Religionsas
 
 - A guerras religiosas demonstras a importância da aplicação de valores morais ao interpretar as fontes de inspirações religiosas.
