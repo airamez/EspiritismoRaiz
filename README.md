@@ -19,5 +19,5 @@
 
 | Conteúdo | URL do vídeo |
 | --- | --- |
-| [Julgar](julgar.md) | [Youtube](https://youtu.be/nb7M5MvPF1w) |
-| [Fundamentos: Re-incarnação e Comunicação com Espiritos](fundamentos.md) | |
+| [Julgar](01-julgar.md) | [Youtube](https://youtu.be/nb7M5MvPF1w) |
+| [Fundamentos: Re-incarnação e Comunicação com Espiritos](02-fundamentos.md) | |

@@ -89,10 +89,10 @@
 
 ## Conteúdo
 
-- [Espirito](/03-espirito.md)
-- [Comunicação com Espíritos](/04-comunicação.md)
-- [Reencarnação](/05-reencarnação.md)
-- [Reencarnação. Contra Pontos](/06-reencarnação-contra.md)
+- [Espirito](03-espirito.md)
+- [Comunicação com Espíritos](04-comunicação.md)
+- [Reencarnação](05-reencarnação.md)
+- [Reencarnação. Contra Pontos](06-reencarnação-contra.md)
 
 ## Conclusão
 
